@@ -1,0 +1,15 @@
+{
+  "owner": {
+    "username": "raulblanko",
+    "email": "a.agency@ukr.net"
+  },
+  "records": {
+    "CNAME": "raulblanko.github.io"
+  },
+  "redirect_config": {
+    "custom_paths": {
+      "/github": "https://github.com/raulblanko",
+      "/gitlab": "https://gitlab.com/raulblanko",
+    }
+  }
+}
